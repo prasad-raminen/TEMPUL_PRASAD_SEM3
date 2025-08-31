@@ -1,0 +1,14 @@
+      FORK ----
+      
+    1)  It creates two processes of same instance of program.       1) parent  ( (int)fork() > 0 )    and 2) child( (int)fork() = 0 )
+    2) the code runs for 2 times 1 -> either parent or child 2-> either parent or child  (both should be different)
+    
+    
+    uses of this : u can use this to work 0nn two things   in laptop simultaneously.
+    
+    Ex: create fork
+    
+    if(fork == 0) --> download_file _1;
+    else if(fork > 0 ) ----> download_file_2;
+    
+    
